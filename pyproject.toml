@@ -1,0 +1,18 @@
+[project]
+name = "video_rag"
+description = "RAG from YouTube Video using OpenAI Embedding and ChromaDB"
+version = "0.1.0"
+authors = ["Your Name <your.email@example.com>"]
+requires-python = ">=3.11"
+dependencies = [
+    "streamlit",
+    "openai",
+    "chromadb",
+    "yt-dlp",
+    "pydub",
+    "whisper",
+    "tiktoken",
+]
+
+[tool.uv]
+# UV-specific settings can be added here if needed
